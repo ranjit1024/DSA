@@ -15,8 +15,8 @@ int main(){
         arr[i - d] = arr[i];
     }
 
-    for(int i = d+1; i < n; i++){
-        arr[i] = temp[d-i];
+    for(int i = d+1 ; i < n; i++){
+        arr[i] = temp[i - (n -d)];
     }
 
     for(int i = 0; i < n; i++){
