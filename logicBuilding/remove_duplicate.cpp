@@ -6,5 +6,11 @@ int main(){
     
     set<int> s;
 
-    
+    for(auto i : arr){
+        s.insert(i);
+    }
+
+    for(auto i : s){
+        cout << i;
+    }
 }
