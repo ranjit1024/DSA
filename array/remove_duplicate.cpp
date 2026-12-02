@@ -2,5 +2,9 @@
 using namespace std;
 
 int main(){
+    vector<int> arr = {1,1,1,1,2,2,3};
+    
+    set<int> s;
+
     
 }
