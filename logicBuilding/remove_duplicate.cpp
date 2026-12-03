@@ -2,15 +2,13 @@
 using namespace std;
 
 int main(){
-    vector<int> arr = {1,1,1,1,2,2,3};
-    
-    set<int> s;
-
-    for(auto i : arr){
-        s.insert(i);
+    vector<int> arr = {1,1,2,2,3,4,4,4};
+    int i = 0;
+    for(int j = 1; j < arr.size(); j++){
+        if(arr[i] != arr[j]){
+            i++;
+            arr[i] = arr[j];
+        }
     }
-
-    for(auto i : s){
-        cout << i;
-    }
+    cout << i;
 }
