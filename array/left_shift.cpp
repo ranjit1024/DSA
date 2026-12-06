@@ -11,6 +11,7 @@ int main(){
     }
 
     // shifting
+    // an then adding
     for(int i = d; i < n; i++){
         arr[i - d] = arr[i];
     }
