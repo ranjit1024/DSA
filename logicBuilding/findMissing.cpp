@@ -3,6 +3,6 @@ using namespace std;
 
 int main(){
     vector<int> arr = {0, 2, 3, 1, 4};
-    sort(arr.begin(), arr.end());
-    
+    int max_arr = *max_element(arr.begin(), arr.end());
+    cout << max_arr;
 }
