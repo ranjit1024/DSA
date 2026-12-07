@@ -10,8 +10,8 @@ int main(){
         N = arr2.size();
     }
     else{
-        N = arr2.size();
+        N = arr1.size();
     }
-
     
+    cout << N;
 }
