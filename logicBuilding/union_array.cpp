@@ -17,5 +17,3 @@ int main(){
     }
     cout << N;
 }
-
-cout << "Data is the key"
