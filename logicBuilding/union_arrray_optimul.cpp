@@ -23,6 +23,7 @@ int main(){
         else{
             if(Union.size() == 0 || Union.back() != num2[j]){
                 Union.push_back(num2[j]);
+                cout << working;
                 j++;
             }
         }
