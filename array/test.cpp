@@ -2,5 +2,6 @@
 using namespace std;
 
 int main(){
-    cout << "fadfa";
+    vector<int> arr = {1,2,5};
+    
 }
